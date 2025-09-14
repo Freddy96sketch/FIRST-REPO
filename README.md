@@ -43,9 +43,9 @@ Here are some of my milestone projects (to be updated as I progress!):
 🎨 Learn HTML, CSS, and JavaScript
 💡 Build real-world projects and collaborate with others
 📫 Connect with Me
-GitHub
-LinkedIn
-📧 Email: youremail@example.com
+GitHub Freddy96Sketch
+LinkedIn Bonanh Modisane
+📧 Email:bonangmodisane96@gmail.com
 
 🚀 Fun Fact
 💡 I love learning new things and can't wait to build my first website!
