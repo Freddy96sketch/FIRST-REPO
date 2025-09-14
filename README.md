@@ -44,7 +44,7 @@ Here are some of my milestone projects (to be updated as I progress!):
 💡 Build real-world projects and collaborate with others
 📫 Connect with Me
 GitHub Freddy96Sketch
-LinkedIn Bonanh Modisane
+LinkedIn Bonang Modisane
 📧 Email:bonangmodisane96@gmail.com
 
 🚀 Fun Fact
